@@ -1,3 +1,3 @@
 # Incheon National University
 ## Linux System
-### Final Exam: TBD
+### Final Exam: December 13t
